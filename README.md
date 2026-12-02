@@ -1,5 +1,5 @@
 # Ex06 BMI Calculator
-## Date:04/09/2026
+## Date:01/12/2026
 ## Reg no: 212225040068
 ## AIM
 To create a BMI calculator using React Router 
